@@ -1,0 +1,9 @@
+=== Expense & Budget Summary ===
+Food: ₹500
+Travel: ₹360
+Data: ₹299
+Study: ₹120
+
+Total Spent: ₹1279
+Budget Limit: ₹1500
+Status: Within budget! ₹221 remaining.
